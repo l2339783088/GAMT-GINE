@@ -150,11 +150,8 @@ Reported benchmark outputs are in `results/runtime_benchmark/`.
 
 Ready-to-paste manuscript and reviewer-response wording is provided in
 `docs/AVAILABILITY_STATEMENTS.md` and `docs/REVIEWER_RESPONSE_TEMPLATE.md`.
-Replace the repository placeholder with the final public GitHub URL after
-publication.
+Public repository: https://github.com/l2339783088/GAMT-GINE
 
 ## License
 
-An MIT license template is provided as `LICENSE_TEMPLATE_MIT.txt`. Confirm that
-this license is compatible with institutional and coauthor requirements, rename
-it to `LICENSE`, and replace the copyright holder before public release.
+This repository is distributed under the MIT License. See `LICENSE` for details.
