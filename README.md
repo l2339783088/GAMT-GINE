@@ -1,7 +1,7 @@
-﻿# GAMT-GINE
+# GAMT-GINE
 
-GAMT-GINE is a geometry-aware multi-task graph neural network for protein鈥搇igand
-binding-affinity prediction. The model represents a protein鈥搇igand complex as an
+GAMT-GINE is a geometry-aware multi-task graph neural network for protein–ligand
+binding-affinity prediction. The model represents a protein–ligand complex as an
 atom-level intermolecular graph, expands continuous interatomic distances with
 Gaussian radial basis functions, and jointly learns a primary Kd/Ki task and an
 auxiliary IC50 task.
@@ -61,7 +61,7 @@ From the repository root:
 python verify_release.py
 ```
 
-This checks the split sizes, duplicate identifiers, train鈥搕est overlap, expected
+This checks the split sizes, duplicate identifiers, train–test overlap, expected
 weight counts, Python 3.9 syntax compatibility, and (when PyTorch is available)
 checkpoint compatibility with `model.py`.
 
@@ -140,7 +140,7 @@ Reported benchmark outputs are in `results/runtime_benchmark/`.
 - `prepare_*`, `train_*`, `test_*`: filtering experiments.
 - `train_ablation.py`, `test_ablation.py`: architecture ablation experiments.
 - `test_feature_ablation.py`: node/edge feature masking.
-- `01_*.py`鈥揱06_*.py`: target annotation and similarity diagnostics.
+- `01_*.py`–`06_*.py`: target annotation and similarity diagnostics.
 - `processed_data/`: published split identifiers and derived labels only.
 - `weights/`, `weights_gen/`: main pretrained models.
 - `saved_models/similarity_5fold/`: similarity-experiment checkpoints.
@@ -150,9 +150,11 @@ Reported benchmark outputs are in `results/runtime_benchmark/`.
 
 Ready-to-paste manuscript and reviewer-response wording is provided in
 `docs/AVAILABILITY_STATEMENTS.md` and `docs/REVIEWER_RESPONSE_TEMPLATE.md`.
-Public repository: https://github.com/l2339783088/GAMT-GINE
+Replace the repository placeholder with the final public GitHub URL after
+publication.
 
 ## License
 
-This repository is distributed under the MIT License. See `LICENSE` for details.
-
+An MIT license template is provided as `LICENSE_TEMPLATE_MIT.txt`. Confirm that
+this license is compatible with institutional and coauthor requirements, rename
+it to `LICENSE`, and replace the copyright holder before public release.
