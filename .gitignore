@@ -1,0 +1,28 @@
+# Raw licensed data
+dataset/
+
+# Generated graph objects and extracted PDBs
+processed_data/graphs/
+processed_data/*_pipeline/graphs/
+TM_align_data/
+
+# Training checkpoints not explicitly included in the release
+**/latest_checkpoint*.pth
+
+# API caches and temporary outputs
+processed_data/target_class_analysis/cache/
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+
+# Local environments and editors
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

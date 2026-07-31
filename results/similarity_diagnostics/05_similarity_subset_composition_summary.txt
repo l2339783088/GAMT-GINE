@@ -1,0 +1,31 @@
+==============================================================================
+Similarity-subset composition summary
+==============================================================================
+Project root: <PROJECT_ROOT>
+Split directory: <PROJECT_ROOT>\processed_data\splits\similarity_experiments
+TM-score file: <PROJECT_ROOT>\tm_score_results.csv
+Important design note: the six lists were independently sampled and are not nested.
+
+Split validation:
+  0%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+  10%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+  20%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+  30%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+  40%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+  50%: rows=2600, unique=2600, duplicates=0, missing_annotations=0
+
+Actual 20% subset:
+  Similar samples: 520
+  Dissimilar samples: 2080
+  NMR structures: 98
+  Resolution >3.0 A structures: 117
+  20%-only relative to 10% and 30% lists: 555
+
+Ratio-preserving permutation diagnostics (5000 resamples):
+  No tested composition metric remained significant after BH correction.
+
+Interpret coordinate-quality results as proxies based on NMR status and global resolution, not as direct measurements of atomic coordinate noise.
+Elapsed time: 0.12 minutes
+
+Output directory: <PROJECT_ROOT>\results\similarity_diagnostics
+==============================================================================

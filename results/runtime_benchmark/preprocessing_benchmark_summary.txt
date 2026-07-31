@@ -1,0 +1,10 @@
+GAMT-GINE preprocessing benchmark
+========================================================================
+Listed CASF-2016 complexes: 285
+Complexes with labels: 285
+Workers: 8
+Complete repeats: 3
+Raw PDB/SDF -> PyG graph -> .pt total time: 14.049114 ± 0.834103 s
+Mean throughput: 20.334215 complexes/s
+Mean peak process-tree CPU RSS: 4396.81 MB
+Mean generated graph total size: 182.9697 MB

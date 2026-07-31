@@ -1,0 +1,35 @@
+==============================================================================
+Similarity prediction-error summary
+==============================================================================
+Project root: <PROJECT_ROOT>
+Test list: <PROJECT_ROOT>\processed_data\splits\test_generalization_2016.txt
+Graph directory: <PROJECT_ROOT>\processed_data\graphs
+Weight directory: <PROJECT_ROOT>\saved_models\similarity_5fold
+Valid test complexes: 285
+
+Five-model ensemble metrics:
+  0%: Rp=0.595926, RMSE=1.744493, MAE=1.397029
+  10%: Rp=0.653758, RMSE=1.695737, MAE=1.353231
+  20%: Rp=0.656894, RMSE=1.652666, MAE=1.330963
+  30%: Rp=0.673181, RMSE=1.618009, MAE=1.315887
+  40%: Rp=0.683157, RMSE=1.595538, MAE=1.279477
+  50%: Rp=0.692643, RMSE=1.596005, MAE=1.303646
+
+Paired per-complex absolute-error test:
+  Comparison: 20% absolute error vs mean of 10% and 30%
+  Mean error increase: -0.003595
+  Median error increase: -0.026172
+  Wilcoxon statistic: 19818
+  Wilcoxon P: 0.68785
+
+Bootstrap metric-difference results are in:
+  06_bootstrap_metric_differences.csv
+Target-class and specific-family drivers are in:
+  06_test_target_class_error_differences.csv
+  06_test_specific_family_error_differences.csv
+Individual high-error complexes are in:
+  06_top_20pct_error_increases.csv
+
+Elapsed time: 1.12 minutes
+Output directory: <PROJECT_ROOT>\results\similarity_diagnostics
+==============================================================================

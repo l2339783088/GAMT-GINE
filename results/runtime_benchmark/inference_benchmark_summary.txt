@@ -1,0 +1,20 @@
+GAMT-GINE inference benchmark
+========================================================================
+Valid CASF-2016 complexes: 285
+Single-model trainable parameters: 237,826
+Five-model ensemble parameters: 1,189,130
+Mean checkpoint size: 0.9209 MB
+Five checkpoints total: 4.6047 MB
+Five-model loading time: 0.481861 s
+BS=1 model-only latency: 14.659635 ± 2.151563 ms/complex
+BS=32 model-only throughput: 360.339714 complexes/s
+285-complex model-only time: 0.795071 ± 0.066632 s
+Graph-to-prediction time: 1.996499 ± 0.156518 s
+Peak process-tree CPU RSS: 881.54 MB
+Peak PyTorch GPU allocated memory: 861.75 MB
+Peak PyTorch GPU reserved memory: 1884.00 MB
+
+Definitions:
+- model-only excludes disk loading, collation, and CPU-to-GPU transfer.
+- graph-to-prediction includes loading existing .pt graphs, collation, transfer, and the five-model ensemble.
+- raw PDB/SDF-to-graph time is measured with the preprocess subcommand.

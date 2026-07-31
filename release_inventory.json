@@ -1,0 +1,18 @@
+{
+  "release_name": "GAMT-GINE_GitHub_release",
+  "total_files": 156,
+  "file_type_counts": {
+    ".csv": 29,
+    ".json": 3,
+    ".md": 7,
+    ".pth": 40,
+    ".py": 43,
+    ".sha256": 1,
+    ".txt": 31,
+    "<no extension>": 2
+  },
+  "root_python_scripts": 43,
+  "main_pretrained_models_casf2013": 5,
+  "main_pretrained_models_casf2016": 5,
+  "similarity_pretrained_models": 30
+}

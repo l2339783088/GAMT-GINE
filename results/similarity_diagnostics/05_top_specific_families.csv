@@ -1,0 +1,151 @@
+﻿Ratio_Percent,Rank,Specific_Family,N,Percent
+0,1,Unclassified family,88,3.3846153846153846
+0,2,Belongs to the Bcl-2 family,71,2.730769230769231
+0,3,Belongs to the glycosyl hydrolase 34 family,61,2.3461538461538463
+0,4,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,49,1.8846153846153846
+0,5,Belongs to the G protein-coupled receptor 1 family,45,1.7307692307692308
+0,6,Belongs to the peptidase T1B family,38,1.4615384615384615
+0,7,Belongs to the 14-3-3 family,38,1.4615384615384615
+0,8,Belongs to the protein prenyltransferase subunit beta family,36,1.3846153846153846
+0,9,Belongs to the importin alpha family,33,1.2692307692307692
+0,10,Belongs to the IAP family,31,1.1923076923076923
+0,11,Protein-name group: Gag-Pol polyprotein,30,1.1538461538461537
+0,12,Protein-name group: HTH-type transcriptional regulator EthR,29,1.1153846153846154
+0,13,Protein-name group: Galectin-3,26,1.0
+0,14,Belongs to the MIF family,23,0.8846153846153846
+0,15,Belongs to the MHC class I family,23,0.8846153846153846
+0,16,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family. CDC5/Polo subfamily,22,0.8461538461538461
+0,17,Belongs to the JHDM3 histone demethylase family,22,0.8461538461538461
+0,18,Belongs to the MDM2/MDM4 family,21,0.8076923076923077
+0,19,Belongs to the peptidase C1 family,20,0.7692307692307693
+0,20,Belongs to the Nudix hydrolase family,20,0.7692307692307693
+0,21,Belongs to the cyclophilin-type PPIase family. PPIase A subfamily,19,0.7307692307692307
+0,22,Belongs to the peptidase M2 family,19,0.7307692307692307
+0,23,Belongs to the FBPase class 1 family,18,0.6923076923076923
+0,24,Belongs to the KEAP1 family,18,0.6923076923076923
+0,25,Belongs to the cyclophilin-type PPIase family,18,0.6923076923076923
+10,1,Unclassified family,90,3.4615384615384617
+10,2,Belongs to the Bcl-2 family,63,2.423076923076923
+10,3,Belongs to the glycosyl hydrolase 34 family,54,2.076923076923077
+10,4,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,42,1.6153846153846154
+10,5,Belongs to the G protein-coupled receptor 1 family,40,1.5384615384615385
+10,6,Belongs to the peptidase T1B family,36,1.3846153846153846
+10,7,Belongs to the 14-3-3 family,35,1.3461538461538463
+10,8,Protein-name group: Gag-Pol polyprotein,34,1.3076923076923077
+10,9,Belongs to the protein prenyltransferase subunit beta family,32,1.2307692307692308
+10,10,Belongs to the IAP family,30,1.1538461538461537
+10,11,Belongs to the importin alpha family,29,1.1153846153846154
+10,12,Protein-name group: HTH-type transcriptional regulator EthR,28,1.0769230769230769
+10,13,Protein-name group: Galectin-3,25,0.9615384615384616
+10,14,Belongs to the MHC class I family,24,0.9230769230769231
+10,15,Belongs to the peptidase C1 family,22,0.8461538461538461
+10,16,Belongs to the MIF family,21,0.8076923076923077
+10,17,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family. CDC5/Polo subfamily,19,0.7307692307692307
+10,18,Belongs to the MDM2/MDM4 family,19,0.7307692307692307
+10,19,Belongs to the Nudix hydrolase family,18,0.6923076923076923
+10,20,Belongs to the cyclophilin-type PPIase family. PPIase A subfamily,17,0.6538461538461539
+10,21,Belongs to the JHDM3 histone demethylase family,17,0.6538461538461539
+10,22,Belongs to the RNA methyltransferase TrmD family,16,0.6153846153846154
+10,23,Belongs to the FBPase class 1 family,16,0.6153846153846154
+10,24,Belongs to the KEAP1 family,16,0.6153846153846154
+10,25,Belongs to the cyclophilin-type PPIase family,16,0.6153846153846154
+20,1,Unclassified family,82,3.1538461538461537
+20,2,Belongs to the Bcl-2 family,56,2.1538461538461537
+20,3,Belongs to the glycosyl hydrolase 34 family,51,1.9615384615384615
+20,4,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,45,1.7307692307692308
+20,5,Belongs to the peptidase T1B family,40,1.5384615384615385
+20,6,Protein-name group: Gag-Pol polyprotein,35,1.3461538461538463
+20,7,Belongs to the G protein-coupled receptor 1 family,33,1.2692307692307692
+20,8,Belongs to the 14-3-3 family,31,1.1923076923076923
+20,9,Belongs to the IAP family,27,1.0384615384615385
+20,10,Belongs to the protein prenyltransferase subunit beta family,26,1.0
+20,11,Belongs to the importin alpha family,25,0.9615384615384616
+20,12,Belongs to the peptidase S1 family,23,0.8846153846153846
+20,13,Belongs to the MDM2/MDM4 family,23,0.8846153846153846
+20,14,Protein-name group: HTH-type transcriptional regulator EthR,23,0.8846153846153846
+20,15,Protein-name group: Galectin-3,22,0.8461538461538461
+20,16,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family. CDC5/Polo subfamily,21,0.8076923076923077
+20,17,Belongs to the MHC class I family,21,0.8076923076923077
+20,18,Belongs to the MIF family,20,0.7692307692307693
+20,19,Belongs to the peptidase C1 family,19,0.7307692307692307
+20,20,Belongs to the alpha-carbonic anhydrase family,17,0.6538461538461539
+20,21,Belongs to the JHDM3 histone demethylase family,17,0.6538461538461539
+20,22,Belongs to the KEAP1 family,17,0.6538461538461539
+20,23,Belongs to the protein kinase superfamily. Tyr protein kinase family. SRC subfamily,17,0.6538461538461539
+20,24,Belongs to the FBPase class 1 family,16,0.6153846153846154
+20,25,Belongs to the Nudix hydrolase family,15,0.5769230769230769
+30,1,Unclassified family,68,2.6153846153846154
+30,2,Belongs to the Bcl-2 family,55,2.1153846153846154
+30,3,Belongs to the glycosyl hydrolase 34 family,47,1.8076923076923077
+30,4,Protein-name group: Gag-Pol polyprotein,39,1.5
+30,5,Belongs to the G protein-coupled receptor 1 family,39,1.5
+30,6,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,38,1.4615384615384615
+30,7,Belongs to the peptidase S1 family,35,1.3461538461538463
+30,8,Belongs to the protein prenyltransferase subunit beta family,29,1.1153846153846154
+30,9,Belongs to the IAP family,26,1.0
+30,10,Belongs to the peptidase T1B family,25,0.9615384615384616
+30,11,Belongs to the importin alpha family,23,0.8846153846153846
+30,12,Belongs to the peptidase C1 family,23,0.8846153846153846
+30,13,Belongs to the alpha-carbonic anhydrase family,23,0.8846153846153846
+30,14,Belongs to the MHC class I family,21,0.8076923076923077
+30,15,Belongs to the peptidase A1 family,19,0.7307692307692307
+30,16,Belongs to the MIF family,19,0.7307692307692307
+30,17,Belongs to the 14-3-3 family,19,0.7307692307692307
+30,18,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily,18,0.6923076923076923
+30,19,Belongs to the RNA methyltransferase TrmD family,18,0.6923076923076923
+30,20,Belongs to the MDM2/MDM4 family,18,0.6923076923076923
+30,21,Protein-name group: HTH-type transcriptional regulator EthR,17,0.6538461538461539
+30,22,Belongs to the protein kinase superfamily. Ser/Thr protein kinase family. CDC5/Polo subfamily,16,0.6153846153846154
+30,23,Protein-name group: Galectin-3,15,0.5769230769230769
+30,24,Belongs to the hepacivirus polyprotein family,15,0.5769230769230769
+30,25,Belongs to the heat shock protein 90 family,15,0.5769230769230769
+40,1,Unclassified family,72,2.769230769230769
+40,2,Belongs to the peptidase S1 family,50,1.9230769230769231
+40,3,Belongs to the Bcl-2 family,43,1.6538461538461537
+40,4,Belongs to the glycosyl hydrolase 34 family,42,1.6153846153846154
+40,5,Protein-name group: Gag-Pol polyprotein,40,1.5384615384615385
+40,6,Belongs to the peptidase A1 family,38,1.4615384615384615
+40,7,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,30,1.1538461538461537
+40,8,Belongs to the protein prenyltransferase subunit beta family,29,1.1153846153846154
+40,9,Belongs to the alpha-carbonic anhydrase family,28,1.0769230769230769
+40,10,Belongs to the peptidase T1B family,27,1.0384615384615385
+40,11,Belongs to the importin alpha family,24,0.9230769230769231
+40,12,Belongs to the nuclear hormone receptor family. NR1 subfamily,24,0.9230769230769231
+40,13,Belongs to the ARTD/PARP family,22,0.8461538461538461
+40,14,Belongs to the G protein-coupled receptor 1 family,22,0.8461538461538461
+40,15,Belongs to the 14-3-3 family,22,0.8461538461538461
+40,16,Belongs to the IAP family,21,0.8076923076923077
+40,17,Belongs to the MDM2/MDM4 family,21,0.8076923076923077
+40,18,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily,20,0.7692307692307693
+40,19,Belongs to the heat shock protein 90 family,19,0.7307692307692307
+40,20,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. MAP kinase subfamily,19,0.7307692307692307
+40,21,Belongs to the peptidase C1 family,18,0.6923076923076923
+40,22,Protein-name group: HTH-type transcriptional regulator EthR,17,0.6538461538461539
+40,23,Belongs to the MHC class I family,17,0.6538461538461539
+40,24,Protein-name group: Galectin-3,16,0.6153846153846154
+40,25,Belongs to the BET family,16,0.6153846153846154
+50,1,Unclassified family,70,2.6923076923076925
+50,2,Belongs to the peptidase S1 family,56,2.1538461538461537
+50,3,Protein-name group: Gag-Pol polyprotein,56,2.1538461538461537
+50,4,Belongs to the alpha-carbonic anhydrase family,44,1.6923076923076923
+50,5,Belongs to the peptidase A1 family,36,1.3846153846153846
+50,6,Belongs to the Bcl-2 family,35,1.3461538461538463
+50,7,Belongs to the metallo-beta-lactamase superfamily. Class-B beta-lactamase family,32,1.2307692307692308
+50,8,Belongs to the glycosyl hydrolase 34 family,31,1.1923076923076923
+50,9,Belongs to the BET family,30,1.1538461538461537
+50,10,Belongs to the peptidase T1B family,24,0.9230769230769231
+50,11,Belongs to the importin alpha family,23,0.8846153846153846
+50,12,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. CDC2/CDKX subfamily,22,0.8461538461538461
+50,13,Belongs to the 14-3-3 family,22,0.8461538461538461
+50,14,Belongs to the G protein-coupled receptor 1 family,21,0.8076923076923077
+50,15,Belongs to the heat shock protein 90 family,19,0.7307692307692307
+50,16,Belongs to the ARTD/PARP family,19,0.7307692307692307
+50,17,Belongs to the nuclear hormone receptor family. NR1 subfamily,18,0.6923076923076923
+50,18,Belongs to the protein prenyltransferase subunit beta family,18,0.6923076923076923
+50,19,Belongs to the protein kinase superfamily. CMGC Ser/Thr protein kinase family. MAP kinase subfamily,18,0.6923076923076923
+50,20,Protein-name group: Galectin-3,18,0.6923076923076923
+50,21,Belongs to the MDM2/MDM4 family,18,0.6923076923076923
+50,22,Belongs to the hepacivirus polyprotein family,15,0.5769230769230769
+50,23,Belongs to the nuclear hormone receptor family. NR3 subfamily,15,0.5769230769230769
+50,24,Belongs to the IAP family,15,0.5769230769230769
+50,25,Protein-name group: HTH-type transcriptional regulator EthR,14,0.5384615384615384
