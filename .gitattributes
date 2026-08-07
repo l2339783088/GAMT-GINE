@@ -7,3 +7,4 @@
 *.pth binary
 *.yaml text eol=lf
 *.yml text eol=lf
+*.svg text eol=lf
