@@ -1,0 +1,23 @@
+﻿group_key,selected_uniprot,target_name,target_class,n_complexes,structure_complete_count,all_structures_complete,unambiguous_uniprot_group,annotation_review_count,affinity_types,homogeneous_kd_or_ki,experimental_pK_min,experimental_pK_max,experimental_pK_range,pdb_ids,basic_eligible,main_analysis_eligible,deterministic_selection_rank
+UNIPROT:Q9Y233,Q9Y233,"cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A",Other enzyme,5,5,True,True,0,Ki,True,2.8860567,11.086186,8.2001293,3ui7|3uuo|4llx|5c28|5c2h,True,True,1
+UNIPROT:P00800,P00800,Thermolysin,Protease,5,5,True,True,0,Ki,True,2.769551,10.167491,7.39794,1qf1|1z9g|3fcq|4tmn|5tmn,True,True,2
+UNIPROT:P00749,P00749,Urokinase-type plasminogen activator,Protease,5,5,True,True,0,Ki,True,2.5718653,9.207608,6.635742700000001,1c5z|1o5b|1owh|1sqa|3kgp,True,True,3
+UNIPROT:P03951,P03951,Coagulation factor XI,Protease,5,5,True,True,0,Ki,True,4.09691,9.522879,5.425968999999999,4cr9|4cra|4crc|4ty7|4x6p,True,True,4
+UNIPROT:P22734,P22734,Catechol O-methyltransferase,Other enzyme,5,5,True,True,0,Ki,True,4.1255183,9.0,4.8744817,3nw9|3oe4|3oe5|3ozs|3ozt,True,True,5
+UNIPROT:P37231,P37231,Peroxisome proliferator-activated receptor gamma,Nuclear receptor,5,5,True,True,0,Ki,True,4.3798637,9.0,4.6201363,2p4y|2yfe|3b1m|3fur|3u9q,True,True,6
+UNIPROT:P18031,P18031,Tyrosine-protein phosphatase non-receptor type 1,Other enzyme,5,5,True,True,0,Ki,True,3.79588,8.39794,4.60206,1bzc|2hb1|2qbp|2qbq|2qbr,True,True,7
+UNIPROT:P04058,P04058,Acetylcholinesterase,Other enzyme,5,5,True,True,0,Ki,True,5.3665314,9.886057,4.519525599999999,1e66|1gpk|1gpn|1h22|1h23,True,True,8
+UNIPROT:P28720,P28720,Queuine tRNA-ribosyltransferase,Other enzyme,5,5,True,True,0,Ki,True,4.5520673,8.69897,4.146902699999999,1r5y|1s38|3gc5|3ge7|3rr4,True,True,9
+UNIPROT:P9WPX7,P9WPX7,3-dehydroquinate dehydratase,Other enzyme,5,5,True,True,0,Ki,True,3.69897,7.5850267,3.8860567,2xb8|3n76|3n7a|3n86|4ciw,True,True,10
+UNIPROT:Q9L5C8,Q9L5C8,Beta-lactamase,Other enzyme,5,5,True,True,0,Ki,True,2.3565474,5.958607,3.6020595999999996,3g2z|3g31|4de1|4de2|4de3,True,True,11
+UNIPROT:P00489,P00489,"Glycogen phosphorylase, muscle form",Other enzyme,5,5,True,True,0,Ki,True,2.3968556,5.9065785,3.5097229000000003,3ebp|3g2n|3l7b|3syr|4eky,True,True,12
+UNIPROT:P02829,P02829,ATP-dependent molecular chaperone HSP82,Other soluble protein,5,5,True,True,0,Kd,True,5.0644927,8.522879,3.4583863,2fxs|2iwx|2vw5|2wer|2yge,True,True,13
+UNIPROT:P23458,P23458,Tyrosine-protein kinase JAK1,Kinase,5,5,True,True,0,Ki,True,6.628932,10.0,3.371068,4e5w|4ivb|4ivc|4ivd|4k77,True,True,14
+UNIPROT:P40337,P40337,von Hippel-Lindau disease tumor suppressor,Other soluble protein,5,5,True,True,0,Kd,True,3.6197886,6.732828,3.1130393999999995,4bkt|4w9c|4w9h|4w9i|4w9l,True,True,15
+UNIPROT:P00811,P00811,Beta-lactamase,Other enzyme,5,5,True,True,0,Ki,True,2.1249387,5.09691,2.9719713000000003,2r9w|3gr2|3gv9|4jxs|4kz6,True,True,16
+UNIPROT:P02754,P02754,Beta-lactoglobulin,Other soluble protein,5,5,True,True,0,Kd,True,4.033389,6.920819,2.88743,3nq9|3ueu|3uev|3uew|3uex,True,True,17
+UNIPROT:P9WFX5,P9WFX5,Anthranilate phosphoribosyltransferase,Other enzyme,5,5,True,True,0,Ki,True,2.9625735,5.823909,2.8613354999999996,3qqs|3r88|3twp|4gkm|4owm,True,True,18
+UNIPROT:O60674,O60674,Tyrosine-protein kinase JAK2,Kinase,5,5,True,True,0,Ki,True,6.69897,9.2218485,2.5228785,4e6q|4f09|4gfm|4hge|4jia,True,True,19
+UNIPROT:P12497,P12497,Gag-Pol polyprotein,Protease,4,4,True,True,4,Kd,True,2.843148,5.1191864,2.2760384000000005,3zso|3zsx|3zt2|4cig,True,True,20
+UNIPROT:P10275,P10275,Androgen receptor,Nuclear receptor,4,4,True,True,0,Ki,True,7.1191864,9.267606,2.1484196000000004,1z95|3b5r|3b65|3b68,True,True,21
+UNIPROT:P04637,P04637,Cellular tumor antigen p53,Other soluble protein,5,5,True,True,0,Kd,True,2.9829667,5.0132284,2.0302617,4agn|4agp|4agq|5a7b|5aba,True,True,22

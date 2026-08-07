@@ -33,19 +33,19 @@
   "dataset": {
     "listed_complexes": 285,
     "valid_complexes": 285,
-    "test_list": "C:\\Users\\Administrator\\MyDrugProject\\processed_data\\splits\\test_generalization_2016.txt",
-    "graph_dir": "C:\\Users\\Administrator\\MyDrugProject\\processed_data\\graphs"
+    "test_list": "processed_data\\splits\\test_generalization_2016.txt",
+    "graph_dir": "processed_data\\graphs"
   },
   "model_and_files": {
     "single_model_trainable_parameters": 237826,
     "five_model_ensemble_parameters": 1189130,
     "single_model_parameter_tensor_mb": 0.9072341918945312,
     "checkpoint_files": [
-      "C:\\Users\\Administrator\\MyDrugProject\\weights_gen\\best_model_fold_1.pth",
-      "C:\\Users\\Administrator\\MyDrugProject\\weights_gen\\best_model_fold_2.pth",
-      "C:\\Users\\Administrator\\MyDrugProject\\weights_gen\\best_model_fold_3.pth",
-      "C:\\Users\\Administrator\\MyDrugProject\\weights_gen\\best_model_fold_4.pth",
-      "C:\\Users\\Administrator\\MyDrugProject\\weights_gen\\best_model_fold_5.pth"
+      "weights_gen\\best_model_fold_1.pth",
+      "weights_gen\\best_model_fold_2.pth",
+      "weights_gen\\best_model_fold_3.pth",
+      "weights_gen\\best_model_fold_4.pth",
+      "weights_gen\\best_model_fold_5.pth"
     ],
     "checkpoint_file_sizes_mb": [
       0.9209442138671875,

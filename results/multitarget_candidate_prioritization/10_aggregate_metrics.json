@@ -1,0 +1,18 @@
+{
+  "n_targets": 22,
+  "n_complexes": 108,
+  "followup_budget": 2,
+  "macro_top_k_recovery": 0.6818181818181818,
+  "exact_top_k_rate": 0.36363636363636365,
+  "top_1_accuracy": 0.36363636363636365,
+  "macro_pairwise_accuracy": 0.7787878787878789,
+  "pooled_pairwise_accuracy": 0.7830188679245284,
+  "macro_spearman_rho": 0.6499999999999999,
+  "macro_shortlist_reduction": 0.5909090909090908,
+  "exact_top_k_targets": 8,
+  "top_1_correct_targets": 8,
+  "pooled_MAE": 0.9302921398148146,
+  "pooled_RMSE": 1.230489531058029,
+  "pooled_Pearson_Rp": 0.8277037416031322,
+  "pooled_Spearman_rho": 0.8332618806040496
+}

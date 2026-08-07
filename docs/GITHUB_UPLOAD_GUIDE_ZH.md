@@ -1,21 +1,44 @@
-# 使用GitHub Desktop发布仓库
+# 仓库维护与上传说明（维护者）
 
-本仓库文件较多，使用GitHub Desktop比网页逐个上传更稳妥。
+公开仓库地址：`https://github.com/l2339783088/GAMT-GINE`
 
-1. 安装并登录GitHub Desktop。
-2. 解压`GAMT-GINE_GitHub_release_candidate.zip`。
-3. 在GitHub Desktop中选择`File` → `Add local repository`。
-4. 选择解压后的`GAMT-GINE_GitHub_release`目录。
-5. 如果提示该目录尚不是Git仓库，选择创建仓库：
-   - Name：`GAMT-GINE`
-   - Description：`Geometry-aware multi-task GINE for protein-ligand binding affinity prediction`
-   - 不要勾选自动添加README、.gitignore或license，因为目录中已经有这些文件。
-6. 在左下角填写提交信息：`Initial reproducibility release`，然后点击`Commit to main`。
-7. 点击`Publish repository`。
-8. 取消`Keep this code private`，确认发布为公开仓库。
-9. 发布完成后复制仓库网址，将其替换到：
-   - `docs/AVAILABILITY_STATEMENTS.md`
-   - `docs/REVIEWER_RESPONSE_TEMPLATE.md`
-   - 论文的Code Availability和Data Availability部分。
+本文件仅用于维护发布版本，不参与模型运行。当前发布包已经包含README、MIT
+许可证、依赖版本、复现文档、split文件、公开权重、结果文件和完整性检查脚本。
 
-发布前不要把PDBbind原始PDB/SDF文件、API缓存、令牌、密码或本地绝对路径加入仓库。
+## 推荐上传方式
+
+由于仓库包含多个模型权重文件，推荐使用GitHub Desktop或Git命令行更新仓库，
+不要逐个文件在网页中手工上传。
+
+上传前在仓库根目录运行：
+
+```powershell
+python verify_release.py
+```
+
+若输出以`Release verification completed successfully.`结束，再进行提交。
+
+## GitHub Desktop
+
+1. 打开GitHub Desktop并登录。
+2. 选择`File -> Add local repository`并选择当前`GAMT-GINE`目录。
+3. 检查变更列表，确认没有`dataset/`原始PDBbind/CASF数据、缓存、密码、令牌或本地绝对路径。
+4. 提交信息可使用`Improve reproducibility documentation for revision`。
+5. 点击`Push origin`同步到公开仓库。
+
+## 若安装Git命令行
+
+```powershell
+git status
+git add .
+git commit -m "Improve reproducibility documentation for revision"
+git push origin main
+```
+
+上传完成后再次从GitHub下载ZIP并运行：
+
+```powershell
+python verify_release.py
+```
+
+以确认公开版本与本地准备的发布包一致。

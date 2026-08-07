@@ -28,7 +28,7 @@
   "runs": [
     {
       "repeat": 1,
-      "run_dir": "C:\\Users\\Administrator\\MyDrugProject\\results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235044_repeat1",
+      "run_dir": "results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235044_repeat1",
       "workers": 8,
       "requested": 285,
       "successful": 285,
@@ -338,7 +338,7 @@
     },
     {
       "repeat": 2,
-      "run_dir": "C:\\Users\\Administrator\\MyDrugProject\\results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235058_repeat2",
+      "run_dir": "results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235058_repeat2",
       "workers": 8,
       "requested": 285,
       "successful": 285,
@@ -648,7 +648,7 @@
     },
     {
       "repeat": 3,
-      "run_dir": "C:\\Users\\Administrator\\MyDrugProject\\results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235113_repeat3",
+      "run_dir": "results\\runtime_benchmark\\preprocessing_runs\\run_20260729_235113_repeat3",
       "workers": 8,
       "requested": 285,
       "successful": 285,

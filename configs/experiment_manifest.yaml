@@ -1,0 +1,73 @@
+release:
+  repository: https://github.com/l2339783088/GAMT-GINE
+  python: "3.9.25"
+  tested_gpu: "NVIDIA GeForce RTX 4090"
+
+model:
+  node_feature_dimension: 17
+  hidden_dimension: 128
+  gnn_layers: 4
+  distance_cutoff_angstrom: 5.0
+  rbf_kernels: 32
+  activation: GELU
+  batch_normalization: false
+  dropout: 0.2
+  global_pooling:
+    - mean
+    - max
+  primary_task: Kd/Ki pK prediction
+  auxiliary_task: IC50 pK prediction
+  auxiliary_loss_weight: 0.5
+
+training:
+  optimizer: AdamW
+  initial_learning_rate: 0.0001
+  weight_decay: 0.01
+  loss: SmoothL1
+  maximum_epochs: 100
+  batch_size: 16
+  folds: 5
+  fold_split:
+    method: KFold
+    shuffle: true
+    random_state: 42
+  scheduler:
+    name: ReduceLROnPlateau
+    monitor: validation_Pearson_Rp
+    mode: max
+    patience_epochs: 10
+    factor: 0.5
+  checkpoint_selection: best validation Pearson Rp within each fold
+  ensemble: arithmetic mean of the five fold predictions
+  deterministic_training_enforced: false
+
+main_experiments:
+  casf2013:
+    train_ids: processed_data/splits/train_baseline_2016.txt
+    test_ids: processed_data/splits/test_baseline_2013.txt
+    train_count: 12795
+    test_count: 195
+    training_script: train.py
+    evaluation_script: test.py
+    checkpoint_directory: weights
+    prediction_file: results/CASF2013_predictions.csv
+  casf2016:
+    train_ids: processed_data/splits/train_generalization_2020.txt
+    test_ids: processed_data/splits/test_generalization_2016.txt
+    train_count: 18752
+    test_count: 285
+    training_script: train_gen.py
+    evaluation_script: test_gen.py
+    checkpoint_directory: weights_gen
+    prediction_file: results/CASF2016_gen_predictions.csv
+
+multitarget_candidate_prioritization:
+  script: analysis/multitarget_candidate_prioritization.py
+  prediction_input: results/CASF2016_gen_predictions.csv
+  minimum_complexes_per_target: 4
+  minimum_experimental_pk_range: 1.5
+  followup_budget: 2
+  bootstrap_iterations: 5000
+  random_ranking_iterations: 10000
+  random_seed: 42
+  output_directory: results/multitarget_candidate_prioritization

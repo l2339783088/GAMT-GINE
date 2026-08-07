@@ -1,18 +1,43 @@
 {
-  "release_name": "GAMT-GINE_GitHub_release",
-  "total_files": 156,
+  "release_name": "GAMT-GINE_reviewer_revision_reproducibility_release",
+  "release_date": "2026-08-07",
+  "repository": "https://github.com/l2339783088/GAMT-GINE",
+  "total_files": 181,
   "file_type_counts": {
-    ".csv": 29,
-    ".json": 3,
-    ".md": 7,
+    ".csv": 39,
+    ".json": 4,
+    ".md": 12,
+    ".png": 3,
     ".pth": 40,
-    ".py": 43,
+    ".py": 45,
     ".sha256": 1,
-    ".txt": 31,
-    "<no extension>": 2
+    ".svg": 2,
+    ".txt": 30,
+    ".yaml": 1,
+    ".yml": 1,
+    "<no extension>": 3
   },
-  "root_python_scripts": 43,
+  "python_scripts_total": 45,
   "main_pretrained_models_casf2013": 5,
   "main_pretrained_models_casf2016": 5,
-  "similarity_pretrained_models": 30
+  "similarity_pretrained_models": 30,
+  "main_split_sizes": {
+    "train_baseline_2016": 12795,
+    "test_baseline_2013": 195,
+    "train_generalization_2020": 18752,
+    "test_generalization_2016": 285
+  },
+  "documentation": [
+    "README.md",
+    "docs/REPRODUCIBILITY.md",
+    "docs/ENVIRONMENT.md",
+    "docs/DATA_LAYOUT.md",
+    "docs/EXPERIMENT_MATRIX.md",
+    "docs/MULTITARGET_CASE_STUDY.md"
+  ],
+  "automation": [
+    "verify_release.py",
+    "reproduce.py",
+    ".github/workflows/release-integrity.yml"
+  ]
 }
